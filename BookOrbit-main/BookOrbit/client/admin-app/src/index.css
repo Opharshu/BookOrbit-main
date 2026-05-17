@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-[#0a0a1a] text-slate-200 font-sans antialiased; }
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: #111128; }
+  ::-webkit-scrollbar-thumb { background: #4f46e5; border-radius: 3px; }
+}
+@layer components {
+  .card { background: rgba(17,17,40,0.9); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; }
+  .glass-dark { background: rgba(17,17,40,0.8); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.08); }
+  .btn-primary { @apply bg-indigo-600 hover:bg-indigo-500 text-white font-semibold px-5 py-2.5 rounded-xl transition-all active:scale-95; }
+  .btn-danger { @apply bg-red-600/20 hover:bg-red-600/40 text-red-400 font-semibold px-4 py-2 rounded-xl transition-all text-sm; }
+  .input { @apply w-full bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 transition-all text-sm; }
+  .badge-green { @apply text-xs px-2 py-1 rounded-full bg-emerald-500/10 text-emerald-400; }
+  .badge-yellow { @apply text-xs px-2 py-1 rounded-full bg-amber-500/10 text-amber-400; }
+  .badge-red { @apply text-xs px-2 py-1 rounded-full bg-red-500/10 text-red-400; }
+  .badge-blue { @apply text-xs px-2 py-1 rounded-full bg-blue-500/10 text-blue-400; }
+  .gradient-text { background: linear-gradient(135deg,#6366f1,#06b6d4); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+}
